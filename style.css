@@ -30,6 +30,7 @@ nav{
     align-items:center;
     padding:18px 60px;
     background:#222;
+    flex-direction: column;
 }
 
 .logo{
@@ -37,11 +38,11 @@ nav{
     font-size:30px;
     font-weight:bold;
 }
-
 nav ul{
     display:flex;
-    list-style:none;
-    gap:30px;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
 }
 
 nav ul li a{
@@ -765,6 +766,81 @@ transform:translateY(-12px);
 100%{
 
 transform:translateY(0);
+
+}
+
+}
+nav{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    background:#222;
+
+}
+
+nav ul{
+
+    display:flex;
+    gap:25px;
+    list-style:none;
+
+}
+
+nav ul li a{
+
+    text-decoration:none;
+    color:white;
+
+}
+
+.menu-toggle{
+
+    display:none;
+    color:white;
+    font-size:30px;
+    cursor:pointer;
+
+}
+@media(max-width:768px){
+
+nav{
+
+    flex-wrap:wrap;
+    padding:15px 20px;
+
+}
+
+.menu-toggle{
+
+    display:block;
+
+}
+
+nav ul{
+
+    display:none;
+
+    flex-direction:column;
+
+    width:100%;
+
+    margin-top:20px;
+
+    text-align:center;
+
+}
+
+nav ul.active{
+
+    display:flex;
+
+}
+
+nav ul li{
+
+    padding:10px 0;
 
 }
 
