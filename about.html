@@ -1,22 +1,33 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
     <meta charset="UTF-8">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Me | Joel Patrick</title>
+
+    <title>About | Joel Patrick</title>
 
     <link rel="stylesheet" href="style.css">
+
 </head>
 
 <body>
-    <div id="particles"></div>
-    <!-- Navigation -->
 
+    <!-- Animated Background -->
+    <div id="particles"></div>
+
+    <!-- Navigation -->
     <nav>
 
         <h2 class="logo">Joel Patrick</h2>
 
-        <ul>
+        <div class="menu-toggle" id="menuToggle">
+            ☰
+        </div>
+
+        <ul id="navLinks">
 
             <li><a href="index.html">Home</a></li>
 
@@ -29,16 +40,18 @@
             <li><a href="contact.html">Contact</a></li>
 
         </ul>
-<button id="darkModeBtn">
-    🌙 Dark Mode
-</button>
+
+        <button id="darkModeBtn">
+
+            🌙 Dark Mode
+
+        </button>
+
     </nav>
 
+    <!-- About -->
 
-
-    <!-- About Section -->
-
-    <section class="about-page">
+    <section class="about-page fade-in">
 
         <div class="about-image">
 
@@ -51,71 +64,112 @@
             <h1>About Me</h1>
 
             <p>
-                My name is <strong>Joel Patrick Chibuzor</strong>. I am currently
-                studying Computer Science at Miva Open University. I enjoy
-                learning new technologies and developing practical solutions
-                through programming.
+
+                Hello! I'm <strong>Joel Patrick</strong>, a Computer Science student
+                with a growing passion for software engineering,
+                cybersecurity and full-stack web development.
+
+            </p>
+
+            <p>
+
+                I enjoy turning ideas into responsive websites using
+                HTML, CSS and JavaScript while continuously learning
+                modern frontend and backend technologies.
+
+            </p>
+
+            <p>
+
+                My long-term goal is to become a highly skilled
+                Full Stack Software Engineer capable of building
+                scalable applications that solve real-world problems.
+
             </p>
 
         </div>
 
     </section>
 
+    <!-- Education -->
 
+    <section class="education fade-in">
 
-    <!-- Educational Background -->
-
-    <section class="education">
-
-        <h2>Educational Background</h2>
-
-        <ul>
-
-            <li>B.Sc Computer Science - Miva Open University</li>
-
-            <li>Senior Secondary School Certificate</li>
-
-            <li>Cyber Security Training</li>
-
-        </ul>
-        
-    </section>
-
-
-
-    <!-- Career Aspirations -->
-
-    <section class="career">
-
-        <h2>Career Aspirations</h2>
+        <h2>Education</h2>
 
         <p>
-            My goal is to become a Full Stack Web Developer and Cyber Security
-            Professional capable of designing secure, modern and responsive web
-            applications for businesses around the world.
+
+            <strong>Bachelor of Science (B.Sc.)(in progress)</strong>
+
+        </p>
+
+        <p>
+
+            Computer Science
+
+        </p>
+
+        <p>
+
+            Miva Open University
+
         </p>
 
     </section>
 
+    <!-- Career Goals -->
 
+    <section class="career fade-in">
 
-    <!-- Technical Skills -->
+        <h2>Career Goals</h2>
 
-    <section class="technical-skills">
+        <ul>
 
-        <h2>Technical Skills</h2>
+            <li>Become a Full Stack Developer.</li>
+
+            <li>Master JavaScript and React.</li>
+
+            <li>Learn Node.js and Express.</li>
+
+            <li>Develop secure web applications.</li>
+
+            <li>Build useful software for businesses.</li>
+
+            <li>Contribute to Open Source Projects.</li>
+
+        </ul>
+
+    </section>
+
+    <!-- Technologies -->
+
+    <section class="technologies fade-in">
+
+        <h2>Technologies I'm Learning</h2>
 
         <div class="skill-container">
 
             <div class="skill-card">
 
-                <h3>HTML</h3>
+                <h3>HTML5</h3>
+
+                <p>
+
+                    Semantic webpage structure.
+
+                </p>
 
             </div>
 
             <div class="skill-card">
 
-                <h3>CSS</h3>
+                <h3>CSS3</h3>
+
+                <p>
+
+                    Flexbox, Grid, Animations and Responsive Design.
+
+                </p>
 
             </div>
 
@@ -123,11 +177,23 @@
 
                 <h3>JavaScript</h3>
 
+                <p>
+
+                    DOM, Events, Functions and APIs.
+
+                </p>
+
             </div>
 
             <div class="skill-card">
 
-                <h3>Python</h3>
+                <h3>Git & GitHub</h3>
+
+                <p>
+
+                    Version control and project deployment.
+
+                </p>
 
             </div>
 
@@ -135,39 +201,106 @@
 
     </section>
 
+    <!-- Programming Progress -->
 
+    <section class="progress-section fade-in">
 
-    <!-- Hobbies -->
+        <h2>Programming Progress</h2>
 
-    <section class="hobbies">
+        <p>HTML</p>
 
-        <h2>Hobbies & Interests</h2>
+        <div class="progress-bar">
 
-        <ol>
+            <div class="progress-fill" data-progress="87">
 
-            <li>Programming</li>
+                87%
 
-            <li>Football</li>
+            </div>
 
-            <li>Reading Technology Articles</li>
+        </div>
 
-            <li>Learning Cyber Security</li>
+        <p>CSS</p>
 
-            <li>Deep Researches</li>
+        <div class="progress-bar">
 
-        </ol>
+            <div class="progress-fill" data-progress="72">
+
+                72%
+
+            </div>
+
+        </div>
+
+        <p>JavaScript</p>
+
+        <div class="progress-bar">
+
+            <div class="progress-fill" data-progress="71">
+
+                71%
+
+            </div>
+
+        </div>
 
     </section>
 
+    <!-- Hobbies -->
 
+    <section class="hobbies fade-in">
 
-    <!-- Footer -->
+        <h2>Interests</h2>
+
+        <ul>
+
+            <li>Web Development</li>
+
+            <li>Cybersecurity</li>
+
+            <li>Artificial Intelligence</li>
+
+            <li>Problem Solving</li>
+
+            <li>Learning New Technologies</li>
+
+            <li>Open Source Projects</li>
+
+        </ul>
+
+    </section>
+
+    <!-- Future -->
+
+    <section class="future fade-in">
+
+        <h2>Future Vision</h2>
+
+        <p>
+
+            I believe learning never stops.
+
+            Every project I build helps me become a better developer.
+
+            My dream is to build impactful software that improves
+            people's lives while continuously expanding my knowledge
+            in software engineering and cybersecurity.
+
+        </p>
+
+    </section>
 
     <footer>
 
-        <p>&copy; 2026 Joel Patrick Chibuzor. All Rights Reserved.</p>
+        <p>
+
+            © 2026 Joel Patrick. All Rights Reserved.
+
+        </p>
 
     </footer>
+
     <script src="script.js"></script>
+
 </body>
+
 </html>
